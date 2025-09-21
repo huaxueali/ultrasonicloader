@@ -1,0 +1,19 @@
+# PlatformIO build output
+.pio/
+.pioenvs/
+.piolibdeps/
+.pio/libdeps/
+.pio/build/
+
+# VS Code
+.vscode/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Python/Node(若不用可删)
+__pycache__/
+*.pyc
+node_modules/
